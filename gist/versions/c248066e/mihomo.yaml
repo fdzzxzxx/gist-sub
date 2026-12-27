@@ -1,0 +1,2377 @@
+proxies:
+  - name: 🇨🇿CZ²_1|6.7MB/s|0%|GPT⁺|GM⁻|YT|TK|X|[原生|商宽]
+    password: ""
+    port: 443
+    server: 37.205.14.137
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: ""
+  - cipher: aes-256-gcm
+    name: 🇩🇪DE²_1|5.7MB/s|0%|GPT⁺|GM-TR|YT-TR|TK|X
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 82.153.62.145
+    type: ss
+    udp: true
+  - name: 🇺🇸US²_1|1.2MB/s|15%|GPT⁺|GM|YT|TK|NF|X|[原生|商宽]
+    password: ""
+    port: 7890
+    server: 210.77.27.162
+    skip-cert-verify: true
+    type: http
+    udp: true
+    username: ""
+  - alpn:
+      - h3
+    auth-str: dongtaiwang.com
+    auth_str: dongtaiwang.com
+    disable-sni: true
+    down: "55"
+    name: 🇺🇸US²_2|2.0MB/s|1%|GPT⁺|YT|TK|X
+    obfs: ""
+    port: 25673
+    protocol: ""
+    server: 137.175.82.41
+    skip-cert-verify: true
+    sni: 137.175.82.41
+    type: hysteria
+    udp: true
+    up: "11"
+  - name: 🇺🇸US²_3|7.0MB/s|38%|GPT⁺|GM|YT|TK|X|[原生|机房]
+    password: ""
+    port: 8888
+    server: 205.185.125.136
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: ""
+  - ip: 172.16.0.2/32
+    ipv6: 2606:4700:110:854d:7b8e:e50:3f38:27e/128
+    name: 🇺🇸US²_4|6.0MB/s|7%|X|[广播|机房]
+    port: 945
+    private-key: +POSMdRi52cdoOspGZg41ycxqk2iZPFA0teuUymYgFc=
+    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+    server: 162.159.195.229
+    type: wireguard
+    udp: true
+  - name: 🇺🇸US²_5|9.6MB/s|0%|GPT⁺|GM|YT|TK|NF|X|[原生|机房]
+    password: ""
+    port: 443
+    server: 167.88.60.226
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: ""
+  - name: 🏴‍☠_1_B🟡🇻🇳bus_dokng.com_b7fbd102|11.5MB/s
+    password: 480w0Yy4
+    port: 62000
+    server: 221.133.22.51
+    type: socks5
+    udp: true
+    username: KUs4xRXd
+  - name: 🇰🇷KR²_1|3.2MB/s|5%|GPT|YT|NF|X|[原生|住宅]
+    port: 1080
+    server: 183.106.215.208
+    type: socks5
+    udp: true
+  - name: 🇮🇳IN²_1|3.1MB/s|2%|GPT⁺|GM|YT|X|[广播|机房]
+    port: 443
+    server: 15.206.173.208
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇨🇿CZ²_2|1.7MB/s|0%|GPT⁺|YTˣ|TK|NF
+    network: tcp
+    packet-encoding: xudp
+    port: 443
+    reality-opts:
+      public-key: AYWmPXv5wk39DJWgeWDYrgcDRahsirUaLmyVYGS_qTY
+      short-id: 2c15383bd35ced09
+    server: 46.28.70.173
+    servername: www.ubuntu.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 2a32bb23-ba3c-4c61-a6ae-0a13bea2e347
+    xudp: true
+  - name: 🏴‍☠_2_>🇰🇷KR|Ls|1128|TG@FProxies|-13ca90cf|3.3MB/s|NF
+    port: 65003
+    server: 218.155.95.170
+    skip-cert-verify: true
+    tls: false
+    type: http
+    udp: true
+  - client-fingerprint: edge
+    flow: xtls-rprx-vision
+    name: 🇫🇷FR²_1|11.8MB/s|37%|GPT⁺|YTˣ|TK|X
+    network: tcp
+    port: 8443
+    reality-opts:
+      public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+      short-id: 6ba85179e30d4fc2
+    server: 164.138.2.35
+    servername: apple.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 5d01aab9-4daf-4d0b-b4b7-467774895419
+  - name: 🇯🇵JP²_1|18.6MB/s|0%|GPT⁺|YT-CNˣ|X|+1
+    password: exaxgqkKkd0TAMrCxeonWg==
+    port: 443
+    server: 153.122.195.25
+    skip-cert-verify: true
+    sni: jpgmo101-cdn-route.couldflare-cdn.com
+    tls: true
+    type: http
+    udp: true
+    username: mrwdfNTD8M79LCukCieldrqZWqs=
+  - name: 🇯🇵JP²_1|18.6MB/s|0%|GPT⁺|YT-CNˣ|X|已裂变
+    password: exaxgqkKkd0TAMrCxeonWg==
+    port: 443
+    server: jpgmo101-cdn-route.couldflare-cdn.com
+    skip-cert-verify: true
+    sni: jpgmo101-cdn-route.couldflare-cdn.com
+    tls: true
+    type: http
+    udp: true
+    username: mrwdfNTD8M79LCukCieldrqZWqs=
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇭🇰HK²_1|0.7MB/s|GM|YT|NF|X
+    network: tcp
+    packet-encoding: xudp
+    port: 1105
+    reality-opts:
+      public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+      short-id: c6c33208
+    server: 2kw6uan7e.szf-797q4z0thq1j-node.552213.xyz
+    servername: makona.is
+    tls: true
+    type: vless
+    udp: true
+    uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    xudp: true
+  - name: 🇺🇸US²_6|8.9MB/s|0%|GPT⁺|GM|YT|TK|NF|X|[原生|机房]
+    password: None
+    port: 443
+    server: 167.88.60.242
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 🇺🇸US²_7|6.6MB/s|2%|GPT⁺|GM|YT|TK|X|[原生|机房]
+    password: ""
+    port: 443
+    server: 35.89.254.112
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: ""
+  - name: 🇺🇸US²_8|6.6MB/s|0%|GPT⁺|GM|YT|TK|X|[原生|机房]
+    password: ""
+    port: 443
+    server: 40.125.44.162
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: ""
+  - name: 🇮🇳IN²_2|6.7MB/s|0%|GPT⁺|GM|YT|X
+    password: ""
+    port: 443
+    server: 3.109.65.43
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: ""
+  - down: ""
+    fingerprint: ""
+    name: 🇩🇪DE²_2|2.6MB/s|0%|GPT⁺|GM⁻|YT|TK|X|[广播|机房]
+    obfs: ""
+    obfs-password: ""
+    password: afa31ea7-0b97-4bc9-b043-daaeca4aef70
+    port: 1443
+    server: 179.254.154.146
+    skip-cert-verify: false
+    sni: 5df48d103c9de1v6.587458.xyz
+    type: hysteria2
+    udp: true
+    up: ""
+  - name: 🇫🇷FR²_2|11.4MB/s|46%|GPT|YTˣ|TK|[广播|机房]
+    port: 9443
+    server: 213.139.9.142
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - alpn:
+      - h3
+    auth: ZG9uZ3RhaXdhbmcuY29t
+    auth-str: dongtaiwang.com
+    down: 55 Mbps
+    down-speed: 55
+    fast-open: false
+    name: 🇺🇸US²_9|2.0MB/s|1%|GPT⁺|YT|TK|X|[原生|机房]
+    port: 45678
+    server: 137.175.82.41
+    skip-cert-verify: true
+    sni: bing.com
+    tfo: false
+    type: hysteria
+    udp: true
+    up: 11 Mbps
+    up-speed: 11
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇯🇵JP²_2|0.6MB/s|GPT⁺|GM|YT|X|[广播|机房]|+1
+    network: tcp
+    packet-encoding: xudp
+    port: 19105
+    reality-opts:
+      public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+      short-id: c6c33208
+    server: 54.46.7.171
+    servername: makona.is
+    tls: true
+    type: vless
+    udp: true
+    uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    xudp: true
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇯🇵JP²_2|0.6MB/s|GPT⁺|GM|YT|X|[广播|机房]|+2
+    network: tcp
+    packet-encoding: xudp
+    port: 19105
+    reality-opts:
+      public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+      short-id: c6c33208
+    server: 16.163.148.155
+    servername: makona.is
+    tls: true
+    type: vless
+    udp: true
+    uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    xudp: true
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇯🇵JP²_2|0.6MB/s|GPT⁺|GM|YT|X|[广播|机房]|已裂变
+    network: tcp
+    packet-encoding: xudp
+    port: 19105
+    reality-opts:
+      public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+      short-id: c6c33208
+    server: l2a5e3wqe.szf-797q4z0thq1j-node.552213.xyz
+    servername: makona.is
+    tls: true
+    type: vless
+    udp: true
+    uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    xudp: true
+  - ip: 172.16.0.2/32
+    ipv6: 2606:4700:110:8384:d7c:8082:4b96:a806/128
+    name: 🇨🇳CN¹_1|6.1MB/s|7%|[广播|机房]
+    port: 2371
+    private-key: yHDdkmaYal/3YIlzZnOX79MrxW6bffJwco1nB9BE5lM=
+    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+    server: 8.6.112.87
+    type: wireguard
+    udp: true
+  - name: 🇩🇪DE¹-US⁰_1|6.9MB/s|7%|GPT⁺-US|GM⁻|YT|TK|NF|X|[广播|机房]¹[原生|机房]⁰
+    password: "null"
+    port: 443
+    server: 172.64.69.89
+    skip-cert-verify: true
+    tfo: false
+    tls: true
+    type: http
+    udp: true
+    username: "null"
+  - ip: 172.16.0.2/32
+    ipv6: 2606:4700:110:8bf6:9c8b:3684:c1fa:4135/128
+    name: 🇨🇳CN¹⁺_1|6.0MB/s|7%|X|[广播|机房]
+    port: 864
+    private-key: kGrPQ5MQV1003MMYB9/9DJuOXK928+mfbwqMjEm2gls=
+    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+    server: 162.159.195.85
+    type: wireguard
+    udp: true
+  - ip: 172.16.0.2/32
+    ipv6: 2606:4700:110:806b:afff:d9f9:d416:b8f9/128
+    name: 🇨🇳CN¹⁺_2|7.8MB/s|7%|X|[广播|机房]
+    port: 4177
+    private-key: kJP+K6MY0VLQ9Xcl1FOj24dMKTuQxk0ry7KY00xiMEM=
+    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+    server: 8.6.112.136
+    type: wireguard
+    udp: true
+  - client-fingerprint: random
+    flow: xtls-rprx-vision
+    name: 🇪🇸ES²_1|1.7MB/s|83%|GPT⁺|GM-IN|YT-IN|TK|X|[广播|商宽]
+    network: tcp
+    packet-encoding: xudp
+    port: 52014
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    server: 151.247.78.70
+    servername: cloudflare.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    xudp: true
+  - alpn:
+      - h3
+    auth: ZG9uZ3RhaXdhbmcuY29t
+    auth-str: dongtaiwang.com
+    down: 55 Mbps
+    down-speed: 55
+    fast-open: false
+    name: 🇺🇸US²_10|1.7MB/s|1%|GPT⁺|YT|TK|X|[原生|机房]
+    port: 25673
+    server: 137.175.82.41
+    skip-cert-verify: true
+    sni: bing.com
+    tfo: false
+    type: hysteria
+    udp: true
+    up: 11 Mbps
+    up-speed: 11
+  - alpn:
+      - h3
+    auth-str: dongtaiwang.com
+    down: "55"
+    name: 🇺🇸US²_11|2.1MB/s|1%|GPT⁺|YT|TK|X|[原生|机房]
+    port: 25673
+    server: 137.175.82.41
+    skip-cert-verify: true
+    type: hysteria
+    udp: true
+    up: "11"
+    x-toolall-mihomo: true
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇺🇸US²_12|0.8MB/s|GPT⁺|GM|YT|TK|X|[原生|机房]|+1
+    network: tcp
+    packet-encoding: xudp
+    port: 3105
+    reality-opts:
+      public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+      short-id: c6c33208
+    server: 54.46.7.171
+    servername: makona.is
+    tls: true
+    type: vless
+    udp: true
+    uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    xudp: true
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇺🇸US²_12|0.8MB/s|GPT⁺|GM|YT|TK|X|[原生|机房]|+2
+    network: tcp
+    packet-encoding: xudp
+    port: 3105
+    reality-opts:
+      public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+      short-id: c6c33208
+    server: 16.163.148.155
+    servername: makona.is
+    tls: true
+    type: vless
+    udp: true
+    uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    xudp: true
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇺🇸US²_12|0.8MB/s|GPT⁺|GM|YT|TK|X|[原生|机房]|已裂变
+    network: tcp
+    packet-encoding: xudp
+    port: 3105
+    reality-opts:
+      public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+      short-id: c6c33208
+    server: l829ixj4e.szf-797q4z0thq1j-node.552213.xyz
+    servername: makona.is
+    tls: true
+    type: vless
+    udp: true
+    uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    xudp: true
+  - name: 🇮🇳IN²_3|8.5MB/s|0%|GPT⁺|GM|YT|X|[广播|机房]
+    password: ""
+    port: 443
+    server: 65.0.68.234
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: ""
+  - ip: 172.16.0.2/32
+    ipv6: 2606:4700:110:8a16:d911:b91c:6844:550f/128
+    name: 🇨🇳CN¹⁺_3|7.0MB/s|7%|X|[广播|机房]
+    port: 943
+    private-key: qBIHRrygIrBufAJ8L/xB6WfTGrh3ktmziLs3MdLgVkA=
+    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+    server: 8.6.112.161
+    type: wireguard
+    udp: true
+  - name: 🇺🇸US²_13|10.4MB/s|0%|GPT|GM|YT|TK|NF|X|[原生|商宽]
+    password: afa31ea7-0b97-4bc9-b043-daaeca4aef70
+    port: 15212
+    server: 198.134.25.61
+    transport: TCP
+    type: mieru
+    udp: true
+    username: afa31ea7-0b97-4bc9-b043-daaeca4aef70
+  - down: ""
+    fingerprint: ""
+    name: 🇪🇸ES²_2|6.9MB/s|100%|GPT⁺|GM⁻-DE|YT-DE|TK|X|[广播|机房]
+    obfs: salamander
+    obfs-password: DPFFQi18XEIWDuvG
+    password: capadm912be8e6:oOFamDlufuLeHFOMNHg5qoj1
+    port: 8447
+    server: 212.227.235.66
+    skip-cert-verify: true
+    sni: vpn.local
+    type: hysteria2
+    udp: true
+    up: ""
+  - name: 🇭🇰HK²_2|10.2MB/s|[广播|机房]
+    port: 8080
+    server: 34.96.238.40
+    tls: false
+    type: http
+    udp: true
+  - alterId: 0
+    cipher: auto
+    name: 🇩🇪DE²_3|8.0MB/s|80%|GPT⁺|GM⁻|YT|TK|X|[广播|机房]
+    network: tcp
+    port: 1270
+    server: 82.153.62.44
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇧🇪BE²_1|2.5MB/s|100%|GPT⁺|YT-JO|TK|X|[广播|商宽]
+    network: tcp
+    packet-encoding: xudp
+    port: 52014
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    server: 82.152.192.168
+    servername: cloudflare.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    xudp: true
+  - alpn:
+      - h3
+    auth-str: dongtaiwang.com
+    down: "20"
+    name: 🇺🇸US²_14|1.9MB/s|1%|GPT⁺|YT|TK|X|[原生|机房]
+    password: dongtaiwang.com
+    port: 25674
+    server: 137.175.82.41
+    servername: bing.com
+    skip-cert-verify: true
+    sni: bing.com
+    type: hysteria
+    udp: true
+    up: "20"
+    x-toolall-mihomo: true
+  - alpn:
+      - h3
+    congestion-controller: bbr
+    name: 🇺🇸US²_15|11.6MB/s|11%|GPT⁺|GM|YT|TK|NF|X|[原生|住宅]
+    password: dongtaiwang.com
+    port: 25443
+    server: 198.247.0.165
+    sni: www.yahoo.com
+    type: shadowquic
+    udp: true
+    udp-over-stream: false
+    username: dongtaiwang.com
+    zero-rtt: true
+  - name: 🇺🇸US²_16|10.4MB/s|0%|GPT|GM|YT|X|[广播|机房]|+1
+    password: exaxgqkKkd0TAMrCxeonWg==
+    port: 443
+    server: 142.249.37.63
+    skip-cert-verify: false
+    sni: usgp3-cdn-route.couldflare-cdn.com
+    tls: true
+    type: http
+    udp: true
+    username: mrwdfNTD8M79LCukCieldrqZWqs=
+  - name: 🇺🇸US²_16|10.4MB/s|0%|GPT|GM|YT|X|[广播|机房]|已裂变
+    password: exaxgqkKkd0TAMrCxeonWg==
+    port: 443
+    server: usgp3-cdn-route.couldflare-cdn.com
+    skip-cert-verify: false
+    sni: usgp3-cdn-route.couldflare-cdn.com
+    tls: true
+    type: http
+    udp: true
+    username: mrwdfNTD8M79LCukCieldrqZWqs=
+  - client-fingerprint: firefox
+    name: 🇺🇸US²_17|1.2MB/s|0%|GPT⁺|GM|YTˣ|TK|X|[广播|住宅拨号]
+    network: tcp
+    packet-encoding: xudp
+    port: 443
+    reality-opts:
+      public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+      short-id: db04ce8bdb8900f1
+    server: 2.27.197.1
+    servername: 1.1.1.1
+    tls: true
+    type: vless
+    udp: true
+    uuid: 3835ddf1-0858-47f9-9bf4-38e6b9db5aa2
+    xudp: true
+  - name: 🏴‍☠_3_Auto-204.168.225.55:8888-HTTP|6.6MB/s
+    port: 8888
+    server: 204.168.225.55
+    tls: false
+    type: http
+    udp: true
+  - name: 🇮🇳IN²_4|7.5MB/s|0%|GPT⁺|GM|YT|X|[广播|机房]
+    password: ""
+    port: 443
+    server: 20.235.106.55
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: ""
+  - ip: 172.16.0.2/32
+    ipv6: 2606:4700:110:8746:adf6:5bf3:1880:7420/128
+    name: 🇺🇸US¹-CN⁰_1|6.4MB/s|7%|[广播|机房]¹⁰
+    port: 1843
+    private-key: 2J4QNoxiIIDhvg2bKW57S9bh2O8yQynFoawpLgAYRU4=
+    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+    server: 162.159.195.214
+    type: wireguard
+    udp: true
+  - name: 🇮🇳IN²_5|6.7MB/s|0%|GPT⁺|GM|YT|X|[广播|机房]
+    password: ""
+    port: 443
+    server: 4.240.88.77
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: ""
+  - client-fingerprint: chrome
+    encryption: none
+    flow: xtls-rprx-vision
+    name: 🇫🇷FR²_3|7.1MB/s|37%|GPT⁺|YTˣ|TK|X|[原生|机房]
+    network: tcp
+    packet-encoding: xudp
+    port: 8443
+    reality-opts:
+      public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+      short-id: 6ba85179e30d4fc2
+    server: 164.138.2.35
+    servername: apple.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 5d01aab9-4daf-4d0b-b4b7-467774895419
+    xudp: true
+  - name: 🇻🇳VN²_1|0.8MB/s|GPT|YT-CNˣ|X
+    port: 443
+    server: 14.225.71.128
+    skip-cert-verify: true
+    tfo: false
+    tls: true
+    type: http
+    udp: true
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇯🇵JP²_3|3.4MB/s|GPT⁺|YT-CNˣ|X|+1
+    network: tcp
+    packet-encoding: xudp
+    port: 6105
+    reality-opts:
+      public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+      short-id: c6c33208
+    server: 16.163.148.155
+    servername: makona.is
+    tls: true
+    type: vless
+    udp: true
+    uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    xudp: true
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇯🇵JP²_3|3.4MB/s|GPT⁺|YT-CNˣ|X|+2
+    network: tcp
+    packet-encoding: xudp
+    port: 6105
+    reality-opts:
+      public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+      short-id: c6c33208
+    server: 54.46.7.171
+    servername: makona.is
+    tls: true
+    type: vless
+    udp: true
+    uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    xudp: true
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇯🇵JP²_3|3.4MB/s|GPT⁺|YT-CNˣ|X|已裂变
+    network: tcp
+    packet-encoding: xudp
+    port: 6105
+    reality-opts:
+      public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+      short-id: c6c33208
+    server: 3rzot6dfe.szf-797q4z0thq1j-node.552213.xyz
+    servername: makona.is
+    tls: true
+    type: vless
+    udp: true
+    uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    xudp: true
+  - name: 🇸🇬SG²_1|0.5MB/s|16%|GPT⁺|YT-CNˣ|NF|X
+    port: 7890
+    server: 117.141.102.68
+    skip-cert-verify: true
+    tls: false
+    type: http
+    udp: true
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🏴‍☠_4_vless-2232291050|2.1MB/s|GPT⁺|GM-SG|YT-SG|X|+1
+    network: tcp
+    packet-encoding: xudp
+    port: 2105
+    reality-opts:
+      public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+      short-id: c6c33208
+    server: 54.46.7.171
+    servername: makona.is
+    tls: true
+    type: vless
+    udp: true
+    uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    xudp: true
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🏴‍☠_4_vless-2232291050|2.1MB/s|GPT⁺|GM-SG|YT-SG|X|+2
+    network: tcp
+    packet-encoding: xudp
+    port: 2105
+    reality-opts:
+      public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+      short-id: c6c33208
+    server: 16.163.148.155
+    servername: makona.is
+    tls: true
+    type: vless
+    udp: true
+    uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    xudp: true
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🏴‍☠_4_vless-2232291050|2.1MB/s|GPT⁺|GM-SG|YT-SG|X|已裂变
+    network: tcp
+    packet-encoding: xudp
+    port: 2105
+    reality-opts:
+      public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+      short-id: c6c33208
+    server: hbbwlgc7e.szf-797q4z0thq1j-node.552213.xyz
+    servername: makona.is
+    tls: true
+    type: vless
+    udp: true
+    uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    xudp: true
+  - name: 🏴‍☠_5_🇻🇳VN_10|198KB/s|R002-260618 [6f15c7ffc046]|2.8MB/s|GPT⁺|X
+    password: jHsK2gqs
+    port: 62000
+    server: 103.184.113.164
+    skip-cert-verify: true
+    type: socks5
+    udp: true
+    username: qT46DZLv
+  - ip: 172.16.0.2/32
+    name: 🇺🇸US²_18|6.6MB/s|7%|NF|X|[原生|机房]
+    port: 890
+    private-key: 2PdIoQgtmQ11bJCJey7+EcIw05fiNwSz8Z60DcXw/Xc=
+    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+    server: 8.6.112.104
+    type: wireguard
+    udp: true
+  - ip: 172.16.0.2/32
+    ipv6: 2606:4700:110:8e45:6ebf:36e7:926b:9d56/128
+    name: 🇺🇸US²_19|6.2MB/s|7%|X|[广播|机房]
+    port: 8854
+    private-key: KKbyNfBI2hCKgyyvwtiT/Gfz2A9pmq6cyc1RBB8HtFY=
+    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+    server: 162.159.195.30
+    type: wireguard
+    udp: true
+  - ip: 172.16.0.2/32
+    ipv6: 2606:4700:110:8c83:8f75:f27f:9d84:bffd/128
+    mtu: 1280
+    name: 🇨🇳CN¹_2|9.9MB/s|7%|X|[广播|机房]
+    port: 928
+    private-key: KhwgJZf2Fr+HWTvt/kabbYqkvK1Oh/FnX8Nsty5T31s=
+    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+    server: 8.47.69.10
+    type: wireguard
+    udp: true
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇯🇵JP²_4|4.1MB/s|GPT⁺|YT-CNˣ|X
+    network: tcp
+    packet-encoding: xudp
+    port: 6105
+    reality-opts:
+      public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+      short-id: c6c33208
+    server: 7x6oxa5he.szf-797q4z0thq1j-node.552213.xyz
+    servername: makona.is
+    tls: true
+    type: vless
+    udp: true
+    uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    xudp: true
+  - ip: 172.16.0.2/32
+    ipv6: 2606:4700:110:8544:e2f7:1db8:9778:7d82/128
+    mtu: 1280
+    name: 🇨🇳CN¹_3|6.6MB/s|7%|X|[广播|机房]
+    port: 890
+    private-key: OIwmqBTykKGBAQgiHVCSEjziC5ecRwPalkzAEy0UE30=
+    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+    reserved:
+      - 55
+      - 251
+      - 11
+    server: 162.159.195.44
+    type: wireguard
+    udp: true
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇯🇵JP²_5|4.6MB/s|GPT⁺|GM|YT|X|[广播|机房]|+1
+    network: tcp
+    packet-encoding: xudp
+    port: 19105
+    reality-opts:
+      public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+      short-id: c6c33208
+    server: 54.46.7.171
+    servername: makona.is
+    tls: true
+    type: vless
+    udp: true
+    uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    xudp: true
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇯🇵JP²_5|4.6MB/s|GPT⁺|GM|YT|X|[广播|机房]|+2
+    network: tcp
+    packet-encoding: xudp
+    port: 19105
+    reality-opts:
+      public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+      short-id: c6c33208
+    server: 16.163.148.155
+    servername: makona.is
+    tls: true
+    type: vless
+    udp: true
+    uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    xudp: true
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇯🇵JP²_5|4.6MB/s|GPT⁺|GM|YT|X|[广播|机房]|已裂变
+    network: tcp
+    packet-encoding: xudp
+    port: 19105
+    reality-opts:
+      public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+      short-id: c6c33208
+    server: 7lfcsetge.szf-797q4z0thq1j-node.552213.xyz
+    servername: makona.is
+    tls: true
+    type: vless
+    udp: true
+    uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    xudp: true
+  - ip: 172.16.0.2/32
+    ipv6: 2606:4700:110:8a91:ca66:c74:41cb:e5f5/128
+    mtu: 1280
+    name: 🇺🇸US²_20|4.9MB/s|7%|X|[广播|机房]
+    port: 2371
+    private-key: +HV83BM2P8siuUsJUUcPeEIlg36dGqYiZ1zefPoJcFk=
+    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+    reserved:
+      - 11
+      - 161
+      - 200
+    server: 8.6.112.248
+    type: wireguard
+    udp: true
+  - ip: 172.16.0.2/32
+    ipv6: 2606:4700:110:89da:75db:56c9:bf6c:9fca/128
+    name: 🇨🇳CN¹_4|7.5MB/s|7%|X|[广播|机房]
+    port: 942
+    private-key: aNfiIoG39JI0YGKeE7Pj/2n2vuPNtAx6fKW6so0zyms=
+    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+    server: 8.6.112.53
+    type: wireguard
+    udp: true
+  - down: ""
+    fingerprint: ""
+    name: 🇩🇪DE¹⁺_1|0.8MB/s|7%|GPT⁺|YTˣ|TK|NF|X|[广播|机房]¹⁰
+    obfs: ""
+    obfs-password: ""
+    password: b652305a-0c63-4527-8cb3-0ea582076124
+    port: 2443
+    server: 195.128.101.253
+    skip-cert-verify: false
+    sni: ka2.freeguard.org
+    type: hysteria2
+    udp: true
+    up: ""
+  - cipher: aes-256-gcm
+    name: 🇩🇪DE²_4|7.0MB/s|100%|GPT⁺|GM⁻|YT|TK|X|[广播|商宽]
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 64.204.147.90
+    type: ss
+    udp: true
+  - name: 🇳🇱NL²_1|5.4MB/s|60%|GPT⁺|YT|TK|X
+    password: "null"
+    port: 9002
+    server: 84.17.47.148
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: "null"
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇩🇪DE²_5|3.2MB/s|48%|GPT⁺|GM⁻|YT|TK|X|[广播|商宽]
+    network: raw
+    packet-encoding: xudp
+    port: 52014
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    server: 151.242.31.160
+    servername: cloudflare.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    xudp: true
+  - client-fingerprint: chrome
+    name: 🇮🇱IL²_1|7.1MB/s|0%|GPT-NL|YTˣ|TK-NL|NF|X
+    network: xhttp
+    packet-encoding: xudp
+    port: 443
+    reality-opts:
+      public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
+      short-id: f72d4a2c7cbbacb1
+    server: 13.141.36.33
+    servername: 80cb66x.nl13.h1clayd.click
+    tls: true
+    type: vless
+    udp: true
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    xhttp-opts:
+      host: 80cb66x.nl13.h1clayd.click
+      mode: auto
+      path: /d610f026b146
+    xudp: true
+  - name: 🇮🇳IN²_6|2.2MB/s|0%|GPT⁺|GM|YT|X|[广播|机房]
+    password: ""
+    port: 443
+    server: 13.235.75.49
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: ""
+  - name: 🇯🇵JP²_6|5.4MB/s|0%|GPT⁺|YT-CNˣ|NF|X|+1
+    password: exaxgqkKkd0TAMrCxeonWg==
+    port: 443
+    server: 153.122.74.242
+    sni: jpgmo102-cdn-route.couldflare-cdn.com
+    tls: true
+    type: http
+    udp: true
+    username: mrwdfNTD8M79LCukCieldrqZWqs=
+  - name: 🇯🇵JP²_6|5.4MB/s|0%|GPT⁺|YT-CNˣ|NF|X|已裂变
+    password: exaxgqkKkd0TAMrCxeonWg==
+    port: 443
+    server: jpgmo102-cdn-route.couldflare-cdn.com
+    sni: jpgmo102-cdn-route.couldflare-cdn.com
+    tls: true
+    type: http
+    udp: true
+    username: mrwdfNTD8M79LCukCieldrqZWqs=
+  - name: 🇻🇳VN²_2|3.6MB/s|NF|[原生|住宅]
+    password: ""
+    port: 8080
+    server: 103.82.20.76
+    skip-cert-verify: true
+    type: http
+    udp: true
+    username: ""
+  - cipher: aes-256-cfb
+    name: 🇯🇵JP²_7|14.6MB/s|1%|GPT⁺|GM|YT|X|[广播|机房]
+    password: amazonskr05
+    port: 443
+    server: 52.69.157.218
+    type: ss
+    udp: true
+  - name: 🇺🇸US²_21|11.2MB/s|0%|GPT|GM|YT|TK|NF|X|[原生|商宽]
+    password: 87938527-9e81-48e0-aef8-9a8d923fff42
+    port: 15212
+    server: 198.134.25.61
+    transport: TCP
+    type: mieru
+    udp: true
+    username: 87938527-9e81-48e0-aef8-9a8d923fff42
+  - alpn:
+      - h3
+    auth-str: dongtaiwang.com
+    auth_str: dongtaiwang.com
+    down: "20"
+    name: 🇺🇸US²_22|1.0MB/s|1%|GPT⁺|YT|TK|X|[原生|机房]
+    obfs: ""
+    port: 20022
+    protocol: ""
+    server: 137.175.82.42
+    skip-cert-verify: true
+    sni: bing.com
+    type: hysteria
+    udp: true
+    up: "20"
+  - name: 🇺🇸US²_23|6.4MB/s|67%|GPT⁺|GM|YT|TK|NF|X|[原生|商宽]
+    password: ""
+    port: 443
+    server: 198.54.133.235
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: ""
+  - alpn:
+      - h3
+    auth-str: dongtaiwang.com
+    down: "20"
+    name: 🇺🇸US²_24|2.0MB/s|1%|GPT⁺|YT|TK|X|[原生|机房]
+    password: dongtaiwang.com
+    port: 25674
+    server: 137.175.82.41
+    servername: bing.com
+    skip-cert-verify: true
+    sni: bing.com
+    type: hysteria
+    udp: true
+    up: "20"
+    x-toolall-mihomo: true
+  - ip: 172.16.0.2/32
+    ipv6: 2606:4700:110:89c7:5fd2:829e:d55f:8c64/128
+    name: 🇺🇸US²_25|5.7MB/s|7%|X|[广播|机房]
+    port: 1010
+    private-key: gOmS4xvqpL2373ZAvbXjQTqnJ5thhXGPd5fn86G15EI=
+    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+    server: 8.6.112.234
+    type: wireguard
+    udp: true
+  - ip: 172.16.0.2/32
+    ipv6: 2606:4700:110:8e76:9521:9213:b07:3b8/128
+    name: 🇺🇸US¹-CN⁰_2|7.4MB/s|7%|X|[广播|机房]¹⁰
+    port: 4177
+    private-key: 4LpTj90ZIy6otKoln5yFkTrkuwkOjIZf3RKfVmkueXU=
+    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+    server: 8.6.112.59
+    type: wireguard
+    udp: true
+  - client-fingerprint: random
+    flow: xtls-rprx-vision
+    name: 🇩🇪DE²_6|5.1MB/s|0%|GPT⁺|GM⁻|YT|TK|X|[广播|机房]
+    network: tcp
+    packet-encoding: xudp
+    port: 52014
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    server: 82.153.62.97
+    servername: cloudflare.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    xudp: true
+  - alpn:
+      - h3
+    auth: ZG9uZ3RhaXdhbmcuY29t
+    auth-str: dongtaiwang.com
+    down: 55 Mbps
+    down-speed: 55
+    fast-open: false
+    name: 🇺🇸US²_26|1.9MB/s|1%|GPT⁺|YT|TK|X|[原生|机房]
+    port: 25673
+    server: 137.175.82.44
+    skip-cert-verify: true
+    sni: bing.com
+    tfo: false
+    type: hysteria
+    udp: true
+    up: 11 Mbps
+    up-speed: 11
+  - name: 🏴‍☠_6_C🟠🇭🇰hos_dokng.com_5800c22b|5.0MB/s|GM-HK|YT-HK
+    password: "6666"
+    port: 6666
+    server: 8.210.157.145
+    type: socks5
+    udp: true
+    username: "6666"
+  - ip: 172.16.0.2/32
+    ipv6: 2606:4700:110:86cb:e59f:6171:79ef:f7a5/128
+    name: 🇨🇳CN¹⁺_4|8.3MB/s|7%|X|[广播|机房]
+    port: 988
+    private-key: KGamDA+UfQ1lZyu0g8hgm054b9/cFgXO11vd7wJGcXY=
+    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+    server: 162.159.195.105
+    type: wireguard
+    udp: true
+  - alterId: 0
+    cipher: auto
+    name: 🇩🇪DE²_7|8.8MB/s|80%|GPT⁺|GM⁻|YT|TK|X
+    network: tcp
+    port: 1270
+    server: 82.153.62.44
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - name: 🇮🇳IN²_7|7.9MB/s|0%|GPT⁺|GM|YT|X|[广播|机房]
+    port: 443
+    server: 98.70.81.29
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - ip: 172.16.0.2/32
+    ipv6: 2606:4700:110:84d5:3f82:c64b:c5d:fad4/128
+    mtu: 1280
+    name: 🇺🇸US¹-CN⁰_3|5.2MB/s|7%|X|[广播|机房]¹⁰
+    port: 903
+    private-key: GBUA34UVX6cRhxE/h7qYJbFDxWNI/dpT6abecvn2C0U=
+    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+    reserved:
+      - 219
+      - 122
+      - 163
+    server: 8.6.112.197
+    type: wireguard
+    udp: true
+  - ip: 172.16.0.2/32
+    ipv6: 2606:4700:110:86cb:e59f:6171:79ef:f7a5/128
+    name: 🇺🇸US¹-CN⁰_4|1.0MB/s|7%|X|[广播|机房]¹⁰
+    port: 8886
+    private-key: KGamDA+UfQ1lZyu0g8hgm054b9/cFgXO11vd7wJGcXY=
+    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+    server: 162.159.195.223
+    type: wireguard
+    udp: true
+  - client-fingerprint: qq
+    name: 🇮🇱IL²_2|8.9MB/s|0%|GPT-NL|YTˣ|TK-NL|NF|X
+    network: xhttp
+    packet-encoding: xudp
+    port: 443
+    reality-opts:
+      public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
+      short-id: f72d4a2c7cbbacb1
+    server: 164.37.224.249
+    servername: 80cb66x.nl13.h1clayd.click
+    tls: true
+    type: vless
+    udp: true
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    xhttp-opts:
+      mode: auto
+      path: /d610f026b146
+    xudp: true
+  - cipher: 2022-blake3-chacha20-poly1305
+    name: 🇩🇪DE²_8|1.4MB/s|0%|GPT⁺|YTˣ|TK|NF|X
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    port: 443
+    server: 47.245.173.254
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: 🇺🇸US²_27|5.5MB/s|33%|GPT⁺|GM|YT|TK|X|[原生|机房]
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 167.88.63.29
+    type: ss
+    udp: true
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇭🇰HK²_3|4.7MB/s|GM|YT|NF|X|[原生|商宽]|+1
+    network: tcp
+    packet-encoding: xudp
+    port: 1105
+    reality-opts:
+      public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+      short-id: c6c33208
+    server: 16.163.148.155
+    servername: makona.is
+    tls: true
+    type: vless
+    udp: true
+    uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    xudp: true
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇭🇰HK²_3|4.7MB/s|GM|YT|NF|X|[原生|商宽]|+2
+    network: tcp
+    packet-encoding: xudp
+    port: 1105
+    reality-opts:
+      public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+      short-id: c6c33208
+    server: 54.46.7.171
+    servername: makona.is
+    tls: true
+    type: vless
+    udp: true
+    uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    xudp: true
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇭🇰HK²_3|4.7MB/s|GM|YT|NF|X|[原生|商宽]|已裂变
+    network: tcp
+    packet-encoding: xudp
+    port: 1105
+    reality-opts:
+      public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+      short-id: c6c33208
+    server: omegsd6je.szf-797q4z0thq1j-node.552213.xyz
+    servername: makona.is
+    tls: true
+    type: vless
+    udp: true
+    uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    xudp: true
+allow-lan: true
+authentication:
+  - sinspired:sinspired
+dns:
+  cache-algorithm: arc
+  default-nameserver:
+    - 114.114.114.114
+    - 8.8.8.8
+    - tls://1.12.12.12:853
+    - tls://223.5.5.5:853
+    - system
+  direct-nameserver:
+    - quic://223.5.5.5:853
+    - quic://223.6.6.6:853
+    - system
+  direct-nameserver-follow-policy: true
+  dns-hijack:
+    - any:53
+    - tcp://any:53
+  enable: true
+  enhanced-mode: fake-ip
+  fake-ip-filter:
+    - "*.local"
+    - "*.lan"
+    - "*.localdomain"
+    - "*.home.arpa"
+    - "*.test"
+    - "*.invalid"
+    - "*.example"
+    - localhost.ptlogin2.qq.com
+    - time.*.com
+    - ntp.*.com
+    - +.push.apple.com
+    - +.miwifi.com
+    - +.market.xiaomi.com
+    - geosite:cn
+    - geosite:private
+  fake-ip-filter-mode: blacklist
+  fake-ip-range: 198.18.0.1/16
+  fallback:
+    - "https://1.1.1.1/dns-query#h3=true"
+    - "https://1.0.0.1/dns-query#h3=true"
+    - "https://8.8.8.8/dns-query#h3=true"
+    - "https://8.8.4.4/dns-query#h3=true"
+    - tls://8.8.4.4
+    - tls://1.1.1.1
+  fallback-filter:
+    domain:
+      - +.google.com
+      - +.youtube.com
+      - +.twitter.com
+      - +.x.com
+      - +.reddit.com
+      - +.telegram.org
+      - +.instagram.com
+      - +.facebook.com
+      - +.jsdelivr.net
+      - +.proton.me
+      - +.chatgpt.com
+      - +.openai.com
+      - +.grok.com
+    geoip: true
+    geoip-code: CN
+    ipcidr:
+      - 240.0.0.0/4
+      - 0.0.0.0/32
+      - 223.75.236.241/32
+      - 182.43.124.6/32
+      - 106.74.25.198/32
+      - 183.192.65.101/32
+  ipv6: true
+  listen: 0.0.0.0:1053
+  nameserver:
+    - 114.114.114.114
+    - 8.8.8.8
+    - tls://223.5.5.5:853
+    - https://doh.pub/dns-query
+    - "https://dns.alidns.com/dns-query#h3=true"
+    - "https://mozilla.cloudflare-dns.com/dns-query#DNS&h3=true"
+    - dhcp://en0
+    - quic://dns.adguard.com:784
+  nameserver-policy:
+    +.1010.com.hk: dns1.pccw.com
+    +.1688.com: quic://dns.alidns.com:853
+    +.25pp.com: quic://dns.alidns.com:853
+    +.360.cn: https://doh.360.cn/dns-query
+    +.360.com: https://doh.360.cn/dns-query
+    +.360.net: https://doh.360.cn/dns-query
+    +.360kuai.com: https://doh.360.cn/dns-query
+    +.360os.com: https://doh.360.cn/dns-query
+    +.360safe.com: https://doh.360.cn/dns-query
+    +.360tpcdn.com: https://doh.360.cn/dns-query
+    +.360webcache.com: https://doh.360.cn/dns-query
+    +.91.com: 180.76.76.76
+    +.acgvideo.com: https://doh.pub/dns-query
+    +.aliapp.org: quic://dns.alidns.com:853
+    +.alibaba-inc.com: quic://dns.alidns.com:853
+    +.alibaba.com: quic://dns.alidns.com:853
+    +.alibabachengdun.com: quic://dns.alidns.com:853
+    +.alibabadns.com: quic://dns.alidns.com:853
+    +.alibabausercontent.com: quic://dns.alidns.com:853
+    +.alicdn.com: quic://dns.alidns.com:853
+    +.alicloudccp.com: quic://dns.alidns.com:853
+    +.alidns.com: quic://dns.alidns.com:853
+    +.aligames.com: quic://dns.alidns.com:853
+    +.aliimg.com: quic://dns.alidns.com:853
+    +.alikunlun.com: quic://dns.alidns.com:853
+    +.alikunlun.net: quic://dns.alidns.com:853
+    +.alios.cn: quic://dns.alidns.com:853
+    +.alipan.com: quic://dns.alidns.com:853
+    +.alipay.cn: quic://dns.alidns.com:853
+    +.alipay.com: quic://dns.alidns.com:853
+    +.alipay.com.cn: quic://dns.alidns.com:853
+    +.alipayobjects.com: quic://dns.alidns.com:853
+    +.aliyun.com: quic://dns.alidns.com:853
+    +.aliyuncs.com: quic://dns.alidns.com:853
+    +.aliyundrive.com: quic://dns.alidns.com:853
+    +.aliyundrive.net: quic://dns.alidns.com:853
+    +.amap.com: quic://dns.alidns.com:853
+    +.anticheatexpert.com: https://doh.pub/dns-query
+    +.antpcdn.com: 180.76.76.76
+    +.autonavi.com: quic://dns.alidns.com:853
+    +.baidu.cn: 180.76.76.76
+    +.baidu.com: 180.76.76.76
+    +.baidubce.com: 180.76.76.76
+    +.baidubcr.com: 180.76.76.76
+    +.baiducontent.com: 180.76.76.76
+    +.baidupcs.com: 180.76.76.76
+    +.baidustatic.com: 180.76.76.76
+    +.baike.com: 180.184.2.2
+    +.baomitu.com: https://doh.360.cn/dns-query
+    +.bcebos.com: 180.76.76.76
+    +.bcelive.com: 180.76.76.76
+    +.bdimg.com: 180.76.76.76
+    +.bdstatic.com: 180.76.76.76
+    +.bdydns.com: 180.76.76.76
+    +.biliapi.com: https://doh.pub/dns-query
+    +.biliapi.net: https://doh.pub/dns-query
+    +.bilibili.cn: https://doh.pub/dns-query
+    +.bilibili.com: https://doh.pub/dns-query
+    +.bilicdn1.com: https://doh.pub/dns-query
+    +.bilicomic.com: https://doh.pub/dns-query
+    +.bilicomics.com: https://doh.pub/dns-query
+    +.biligame.com: https://doh.pub/dns-query
+    +.biligame.net: https://doh.pub/dns-query
+    +.biliimg.com: https://doh.pub/dns-query
+    +.bilivideo.cn: https://doh.pub/dns-query
+    +.bilivideo.com: https://doh.pub/dns-query
+    +.bilivideo.net: https://doh.pub/dns-query
+    +.byteacctimg.com: 180.184.2.2
+    +.bytecdn.cn: 180.184.2.2
+    +.byted-static.com: 180.184.2.2
+    +.bytedance.com: 180.184.2.2
+    +.bytednsdoc.com: 180.184.2.2
+    +.bytegoofy.com: 180.184.2.2
+    +.byteimg.com: 180.184.2.2
+    +.bytetcc.com: 180.184.2.2
+    +.cabletv.com.hk: dns2.hkcable.com.hk
+    +.cainiao.com: quic://dns.alidns.com:853
+    +.cainiao.com.cn: quic://dns.alidns.com:853
+    +.cainiaoyizhan.com: quic://dns.alidns.com:853
+    +.cdn-go.cn: https://doh.pub/dns-query
+    +.cdngslb.com: quic://dns.alidns.com:853
+    +.cht.com.tw: https://dns.hinet.net/dns-query
+    +.cibntv.net: quic://dns.alidns.com:853
+    +.codehub.cn: https://doh.pub/dns-query
+    +.coding.net: https://doh.pub/dns-query
+    +.dingtalk.com: quic://dns.alidns.com:853
+    +.dnspod.cn: https://doh.pub/dns-query
+    +.dnspod.com: https://doh.pub/dns-query
+    +.dnsv1.com: https://doh.pub/dns-query
+    +.douyin.com: 180.184.2.2
+    +.douyincdn.com: 180.184.2.2
+    +.douyinliving.com: 180.184.2.2
+    +.douyinpic.com: 180.184.2.2
+    +.douyinstatic.com: 180.184.2.2
+    +.douyinvod.com: 180.184.2.2
+    +.duapp.com: 180.76.76.76
+    +.duokan.com: https://doh.pub/dns-query
+    +.edge-byted.com: 180.184.2.2
+    +.ele.me: quic://dns.alidns.com:853
+    +.elemecdn.com: quic://dns.alidns.com:853
+    +.emome.net: https://dns.hinet.net/dns-query
+    +.etao.com: quic://dns.alidns.com:853
+    +.feelgood.cn: 180.184.2.2
+    +.feiliao.com: 180.184.2.2
+    +.feishu.cn: 180.184.2.2
+    +.feishu.net: 180.184.2.2
+    +.feishucdn.com: 180.184.2.2
+    +.feishupkg.com: 180.184.2.2
+    +.feizhu.com: quic://dns.alidns.com:853
+    +.fliggy.com: quic://dns.alidns.com:853
+    +.freshhema.com: quic://dns.alidns.com:853
+    +.gaode.com: quic://dns.alidns.com:853
+    +.gdtimg.com: https://doh.pub/dns-query
+    +.goofish.com: quic://dns.alidns.com:853
+    +.gov.cn: 1.2.4.8
+    +.gtimg.cn: https://doh.pub/dns-query
+    +.gtimg.com: https://doh.pub/dns-query
+    +.gtimg.com.cn: https://doh.pub/dns-query
+    +.guoguo-app.com: quic://dns.alidns.com:853
+    +.hao123.com: 180.76.76.76
+    +.haosou.com: https://doh.360.cn/dns-query
+    +.hdslb.com: https://doh.pub/dns-query
+    +.he.net: https://ordns.he.net/dns-query
+    +.hellobike.com: quic://dns.alidns.com:853
+    +.hemamax.com: quic://dns.alidns.com:853
+    +.hemaos.com: quic://dns.alidns.com:853
+    +.hemashare.cn: quic://dns.alidns.com:853
+    +.hichina.com: quic://dns.alidns.com:853
+    +.hinet.net: https://dns.hinet.net/dns-query
+    +.hk.kddi.com: apple.kdd.net.hk
+    +.hkcable.com.hk: dns1.hkcable.com.hk
+    +.hkcsl.com: dns1.pccw.com
+    +.huoshan.com: 180.184.2.2
+    +.huoshanstatic.com: 180.184.2.2
+    +.huoshanzhibo.com: 180.184.2.2
+    +.i-cable.com: dns2.hkcable.com.hk
+    +.ialicdn.com: quic://dns.alidns.com:853
+    +.ibytedapm.com: 180.184.2.2
+    +.iconfont.cn: quic://dns.alidns.com:853
+    +.idqqimg.com: https://doh.pub/dns-query
+    +.iesdouyin.com: 180.184.2.2
+    +.igamecj.com: https://doh.pub/dns-query
+    +.iqiyi.com: 180.76.76.76
+    +.iqiyipic.com: 180.76.76.76
+    +.ixgvideo.com: 180.184.2.2
+    +.ixigua.com: 180.184.2.2
+    +.ixiguavideo.com: 180.184.2.2
+    +.jomodns.com: 180.76.76.76
+    +.jomoxc.com: 180.76.76.76
+    +.koubei.com: quic://dns.alidns.com:853
+    +.local: system
+    +.mi-fds.com: https://doh.pub/dns-query
+    +.mi-idc.com: https://doh.pub/dns-query
+    +.mi-img.com: https://doh.pub/dns-query
+    +.mi.com: https://doh.pub/dns-query
+    +.mifile.cn: https://doh.pub/dns-query
+    +.mijia.tech: https://doh.pub/dns-query
+    +.miui.com: https://doh.pub/dns-query
+    +.mmstat.com: quic://dns.alidns.com:853
+    +.moov.hk: dns3.pccw.com
+    +.mxhichina.com: quic://dns.alidns.com:853
+    +.myalicdn.com: quic://dns.alidns.com:853
+    +.myapp.com: https://doh.pub/dns-query
+    +.mybank.cn: quic://dns.alidns.com:853
+    +.myqcloud.com: https://doh.pub/dns-query
+    +.now-tv.com: dns2.pccw.com
+    +.now.com: dns2.pccw.com
+    +.nowe.com: dns2.pccw.com
+    +.npmmirror.com: quic://dns.alidns.com:853
+    +.oceanengine.com: 180.184.2.2
+    +.pccw.com: dns1.pccw.com
+    +.pstatp.com: 180.184.2.2
+    +.qcloud.com: https://doh.pub/dns-query
+    +.qcloudimg.com: https://doh.pub/dns-query
+    +.qh-cdn.com: https://doh.360.cn/dns-query
+    +.qhimg.com: https://doh.360.cn/dns-query
+    +.qhimgs.com: https://doh.360.cn/dns-query
+    +.qhimgs?.com: https://doh.360.cn/dns-query
+    +.qhmsg.com: https://doh.360.cn/dns-query
+    +.qhres.com: https://doh.360.cn/dns-query
+    +.qhres2.com: https://doh.360.cn/dns-query
+    +.qhstatic.com: https://doh.360.cn/dns-query
+    +.qhupdate.com: https://doh.360.cn/dns-query
+    +.qihucdn.com: https://doh.360.cn/dns-query
+    +.qiku.com: https://doh.360.cn/dns-query
+    +.qlivecdn.com: https://doh.pub/dns-query
+    +.qlogo.cn: https://doh.pub/dns-query
+    +.qpic.cn: https://doh.pub/dns-query
+    +.qq.com: https://doh.pub/dns-query
+    +.qq.com.cn: https://doh.pub/dns-query
+    +.qqmail.com: https://doh.pub/dns-query
+    +.qzone.com: https://doh.pub/dns-query
+    +.roblox.cn: https://doh.pub/dns-query
+    +.robloxdev.cn: https://doh.pub/dns-query
+    +.shifen.com: 180.76.76.76
+    +.shyhhema.com: quic://dns.alidns.com:853
+    +.sm.cn: quic://dns.alidns.com:853
+    +.smtcdns.net: https://doh.pub/dns-query
+    +.snssdk.com: 180.184.2.2
+    +.so.com: https://doh.360.cn/dns-query
+    +.sogo.com: https://doh.pub/dns-query
+    +.sogou.com: https://doh.pub/dns-query
+    +.sogoucdn.com: https://doh.pub/dns-query
+    +.soku.com: quic://dns.alidns.com:853
+    +.soso.com: https://doh.pub/dns-query
+    +.taipei: https://dns.twnic.tw/dns-query
+    +.tanx.com: quic://dns.alidns.com:853
+    +.taobao.com: quic://dns.alidns.com:853
+    +.taobaocdn.com: quic://dns.alidns.com:853
+    +.taopiaopiao.com: quic://dns.alidns.com:853
+    +.tb.cn: quic://dns.alidns.com:853
+    +.tbcache.com: quic://dns.alidns.com:853
+    +.tcdnlive.com: https://doh.pub/dns-query
+    +.tencent-cloud.com: https://doh.pub/dns-query
+    +.tencent-cloud.net: https://doh.pub/dns-query
+    +.tencent.com: https://doh.pub/dns-query
+    +.tencent.com.cn: https://doh.pub/dns-query
+    +.tencentcs.cn: https://doh.pub/dns-query
+    +.tencentmusic.com: https://doh.pub/dns-query
+    +.theclub.com.hk: dns1.pccw.com
+    +.tieba.com: 180.76.76.76
+    +.tmall.com: quic://dns.alidns.com:853
+    +.toutiao.com: 180.184.2.2
+    +.toutiaocloud.com: 180.184.2.2
+    +.toutiaoimg.cn: 180.184.2.2
+    +.toutiaoimg.com: 180.184.2.2
+    +.toutiaopage.com: 180.184.2.2
+    +.toutiaostatic.com: 180.184.2.2
+    +.toutiaovod.com: 180.184.2.2
+    +.tudou.com: quic://dns.alidns.com:853
+    +.tw: https://dns.twnic.tw/dns-query
+    +.uc.cn: quic://dns.alidns.com:853
+    +.uczzd.cn: quic://dns.alidns.com:853
+    +.udqqimg.com: https://doh.pub/dns-query
+    +.upos-sz-mirrorali.bilivideo.com: https://dns.alidns.com/dns-query
+    +.upos-sz-mirrorali?.bilivideo.com: https://dns.alidns.com/dns-query
+    +.upos-sz-mirrorali??.bilivideo.com: https://dns.alidns.com/dns-query
+    +.upos-sz-mirrorbos.bilivideo.com: 180.76.76.76
+    +.upos-sz-mirrorcos.bilivideo.com: https://doh.pub/dns-query
+    +.upos-sz-mirrorcos?.bilivideo.com: https://doh.pub/dns-query
+    +.upos-sz-mirrorcos??.bilivideo.com: https://doh.pub/dns-query
+    +.upos-sz-upcdnbd??.bilivideo.com: 180.76.76.76
+    +.upos-sz-upcdntx.bilivideo.com: https://doh.pub/dns-query
+    +.viu.com: dns3.pccw.com
+    +.viu.tv: dns3.pccw.com
+    +.volccdn.com: 180.184.2.2
+    +.volces.com: 180.184.2.2
+    +.volcvideo.com: 180.184.2.2
+    +.wandoujia.com: quic://dns.alidns.com:853
+    +.wegame.com: https://doh.pub/dns-query
+    +.wegame.com.cn: https://doh.pub/dns-query
+    +.wegameplus.com: https://doh.pub/dns-query
+    +.weixin.com: https://doh.pub/dns-query
+    +.weixinbridge.com: https://doh.pub/dns-query
+    +.weiyun.com: https://doh.pub/dns-query
+    +.xiami.com: quic://dns.alidns.com:853
+    +.xiami.net: quic://dns.alidns.com:853
+    +.xiaoaisound.com: https://doh.pub/dns-query
+    +.xiaodutv.com: 180.76.76.76
+    +.xiaomi.cn: https://doh.pub/dns-query
+    +.xiaomi.com: https://doh.pub/dns-query
+    +.xiaomi.net: https://doh.pub/dns-query
+    +.xiaomiev.com: https://doh.pub/dns-query
+    +.xiaomixiaoai.com: https://doh.pub/dns-query
+    +.xiaomiyoupin.com: https://doh.pub/dns-query
+    +.yitao.com: quic://dns.alidns.com:853
+    +.ykimg.com: quic://dns.alidns.com:853
+    +.youku.com: quic://dns.alidns.com:853
+    +.yunjiasu-cdn.net: 180.76.76.76
+    +.yunos.com: quic://dns.alidns.com:853
+    +.yunpan.cn: https://doh.360.cn/dns-query
+    +.yunpan.com: https://doh.360.cn/dns-query
+    +.yunpan.com.cn: https://doh.360.cn/dns-query
+    +.zijieapi.com: 180.184.2.2
+    +.zjcdn.com: 180.184.2.2
+    geosite:category-ads-all: rcode://success
+    geosite:cn,private,apple:
+      - quic://223.5.5.5:853
+      - quic://223.6.6.6:853
+      - https://223.5.5.5/dns-query
+      - https://223.6.6.6/dns-query
+      - "https://doh.pub/dns-query#h3=true"
+      - system
+    geosite:gfw:
+      - "https://cloudflare-dns.com/dns-query#h3=true"
+      - "https://dns.google/dns-query#h3=true"
+    www.baidu.com,+.google.cn:
+      - 223.5.5.5
+      - https://dns.alidns.com/dns-query
+  prefer-h3: true
+  proxy-server-nameserver:
+    - quic://223.5.5.5:853
+    - "https://dns.alidns.com/dns-query#h3=true"
+    - "https://doh.pub/dns-query#h3=true"
+  proxy-server-nameserver-policy:
+    +.baidu.com: 223.5.5.5
+    +.cloudflre.com: 1.1.1.1
+    +.github.com: 223.5.5.5
+    +.githubusercontent.com: 223.5.5.5
+    +.local: system
+    +.node.daacc.org: https://ddhjiadji6959dadaa.daacc.org/dns-query
+  respect-rules: false
+  use-hosts: true
+  use-system-hosts: true
+find-process-mode: strict
+geo-auto-update: false
+geo-update-interval: 72
+geox-url:
+  geoip: https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@latest/geoip.dat
+  geosite: https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@latest/geosite.dat
+  mmdb: https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@latest/geoip.metadb
+hosts:
+  1dot1dot1dot1.cloudflare-dns.com: 1.1.1.1
+  cloudflare-dns.com: 104.16.249.249
+  dns.alidns.com: 223.5.5.5
+  dns.google: 8.8.8.8
+  dns.twnic.tw: 101.101.101.101
+  dns64.dns.google: 2001:4860:4860::6464
+  doh.360.cn: 23.6.48.18
+  doh.pub: 1.12.12.12
+  dot.360.cn: 101.198.198.198
+  dot.pub: 1.12.12.12
+  one.one.one.one: 1.1.1.1
+  ordns.he.net: 74.82.42.42
+  sub.store: 127.0.0.1
+  subs.check: 127.0.0.1
+ipv6: true
+log-level: error
+mixed-port: 10801
+mode: rule
+ntp:
+  dialer-proxy: ""
+  enable: false
+  interval: 30
+  port: 123
+  server: time.apple.com
+  write-to-system: false
+port: 7890
+profile:
+  store-fake-ip: true
+  store-selected: true
+proxy-groups:
+  - exclude-filter: (?i)Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置
+    icon: https://testingcf.jsdelivr.net/gh/Orz-3/mini@master/Color/Global.png
+    include-all: false
+    name: GLOBAL
+    proxies:
+      - PROXY
+      - AI
+      - Cloudflare
+      - YouTube
+      - Netflix
+      - TikTok
+      - MANUAL
+      - DIRECT
+    type: select
+  - exclude-filter: (?i)Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置
+    icon: https://testingcf.jsdelivr.net/gh/Orz-3/mini@master/Color/Static.png
+    include-all: false
+    max-failed-times: 3
+    name: PROXY
+    proxies:
+      - AUTO
+      - AI
+      - Cloudflare
+      - MANUAL
+      - HK-AUTO
+      - JP-AUTO
+      - TW-AUTO
+      - SG-AUTO
+      - US-AUTO
+      - DIRECT
+    type: select
+  - exclude-filter: (?i)Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置
+    icon: https://testingcf.jsdelivr.net/gh/Orz-3/mini@master/Color/Available.png
+    include-all: true
+    name: MANUAL
+    proxies:
+      - AUTO
+    type: select
+  - icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/AI.png
+    interval: 300
+    max-failed-times: 2
+    name: AI
+    proxies:
+      - AI-AUTO
+      - OpenAI
+      - Claude
+      - Gemini
+      - Copilot
+      - Cloudflare
+      - MANUAL
+    type: select
+    url: https://cp.cloudflare.com/generate_204
+  - icon: https://testingcf.jsdelivr.net/gh/Orz-3/mini@master/Color/OpenAI.png
+    interval: 300
+    max-failed-times: 2
+    name: OpenAI
+    proxies:
+      - OpenAI-AUTO
+      - Cloudflare
+      - MANUAL
+    type: fallback
+    url: https://cp.cloudflare.com/generate_204
+  - icon: https://testingcf.jsdelivr.net/gh/sinspired/proxy-rules@main/ico/Claude.png
+    max-failed-times: 2
+    name: Claude
+    proxies:
+      - OpenAI-AUTO
+      - Cloudflare
+      - MANUAL
+    type: select
+  - icon: https://testingcf.jsdelivr.net/gh/sinspired/proxy-rules@main/ico/Gemini.png
+    max-failed-times: 2
+    name: Gemini
+    proxies:
+      - Gemini-AUTO
+      - Cloudflare
+      - MANUAL
+    type: select
+  - icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Copilot.png
+    name: Copilot
+    proxies:
+      - Copilot-AUTO
+      - Cloudflare
+      - MANUAL
+    type: fallback
+  - icon: https://testingcf.jsdelivr.net/gh/Orz-3/mini@master/Color/Bing.png
+    name: Bing
+    proxies:
+      - Copilot
+      - DIRECT
+      - PROXY
+    type: select
+  - icon: https://testingcf.jsdelivr.net/gh/Orz-3/mini@master/Color/Google.png
+    interval: 300
+    name: Google
+    proxies:
+      - YouTube
+      - PROXY
+      - Gemini
+      - AUTO
+      - HK-AUTO
+      - JP-AUTO
+      - US-AUTO
+      - TW-AUTO
+      - SG-AUTO
+    type: select
+    url: https://www.gstatic.com/generate_204
+  - icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/YouTube.png
+    interval: 300
+    name: YouTube
+    proxies:
+      - YouTube-AUTO
+      - YouTube-CN
+      - Gemini
+      - AUTO
+      - HK-AUTO
+      - JP-AUTO
+      - US-AUTO
+      - TW-AUTO
+      - SG-AUTO
+    type: select
+    url: https://www.gstatic.com/generate_204
+  - icon: https://github.com/shindgewongxj/WHATSINStash/raw/main/icon/x.png
+    interval: 300
+    name: Twitter
+    proxies:
+      - Cloudflare
+      - AI
+      - OpenAI
+      - PROXY
+      - MANUAL
+      - AUTO
+    type: fallback
+    url: https://cp.cloudflare.com/generate_204
+  - icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Cloudflare.png
+    interval: 300
+    name: Cloudflare
+    proxies:
+      - CF-AUTO
+      - AUTO
+      - HK-AUTO
+      - JP-AUTO
+      - US-AUTO
+      - TW-AUTO
+      - SG-AUTO
+      - MANUAL
+    type: fallback
+    url: https://cp.cloudflare.com/generate_204
+  - exclude-filter: (?i)Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置
+    icon: https://testingcf.jsdelivr.net/gh/Orz-3/mini@master/Color/TikTok.png
+    include-all: false
+    name: TikTok
+    proxies:
+      - TK-US-AUTO
+      - TK-JP-AUTO
+      - TK-VN-AUTO
+      - TK-SG-AUTO
+      - TK-TW-AUTO
+      - MANUAL
+    type: select
+  - icon: https://testingcf.jsdelivr.net/gh/sinspired/proxy-rules@main/ico/Spotify.png
+    name: Spotify
+    proxies:
+      - US-AUTO
+      - HK-AUTO
+      - JP-AUTO
+      - TW-AUTO
+      - SG-AUTO
+      - PROXY
+      - AUTO
+      - DIRECT
+    type: select
+  - icon: https://testingcf.jsdelivr.net/gh/Orz-3/mini@master/Color/Telegram.png
+    name: Telegram
+    proxies:
+      - PROXY
+      - Cloudflare
+      - AUTO
+      - HK-AUTO
+      - JP-AUTO
+      - US-AUTO
+      - TW-AUTO
+      - SG-AUTO
+      - MANUAL
+    type: fallback
+  - icon: https://testingcf.jsdelivr.net/gh/Orz-3/mini@master/Color/Netflix.png
+    name: Netflix
+    proxies:
+      - Netflix-AUTO
+      - PROXY
+      - Cloudflare
+      - AUTO
+      - HK-AUTO
+      - JP-AUTO
+      - US-AUTO
+      - TW-AUTO
+      - SG-AUTO
+      - MANUAL
+    type: select
+  - icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Disney.png
+    name: Disney
+    proxies:
+      - Disney-AUTO
+      - PROXY
+      - Cloudflare
+      - AUTO
+      - HK-AUTO
+      - JP-AUTO
+      - US-AUTO
+      - TW-AUTO
+      - SG-AUTO
+      - MANUAL
+    type: fallback
+  - icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Apple.png
+    name: Apple
+    proxies:
+      - DIRECT
+      - PROXY
+      - Cloudflare
+      - AUTO
+      - HK-AUTO
+      - JP-AUTO
+      - US-AUTO
+      - TW-AUTO
+      - SG-AUTO
+      - MANUAL
+    type: select
+  - icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Apple.png
+    name: Apple-Intl
+    proxies:
+      - PROXY
+      - Cloudflare
+      - AUTO
+      - HK-AUTO
+      - JP-AUTO
+      - US-AUTO
+      - TW-AUTO
+      - SG-AUTO
+      - MANUAL
+      - DIRECT
+    type: select
+  - icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/ForeignMedia.png
+    name: Media-Intl
+    proxies:
+      - PROXY
+      - Cloudflare
+      - AUTO
+      - HK-AUTO
+      - JP-AUTO
+      - US-AUTO
+      - TW-AUTO
+      - SG-AUTO
+      - MANUAL
+      - DIRECT
+    type: select
+  - icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Heart.png
+    name: Adult
+    proxies:
+      - PROXY
+      - Cloudflare
+      - AUTO
+      - HK-AUTO
+      - JP-AUTO
+      - US-AUTO
+      - TW-AUTO
+      - SG-AUTO
+      - MANUAL
+      - DIRECT
+    type: fallback
+  - icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/China.png
+    name: CN
+    proxies:
+      - DIRECT
+      - AI
+      - PROXY
+      - MANUAL
+      - AUTO
+    type: select
+  - icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Final.png
+    name: FINAL
+    proxies:
+      - PROXY
+      - Cloudflare
+      - AUTO
+      - HK-AUTO
+      - JP-AUTO
+      - US-AUTO
+      - TW-AUTO
+      - SG-AUTO
+      - MANUAL
+      - DIRECT
+    type: select
+  - exclude-filter: (?i)Traffic|Expire|Premium|⁻|频道|订阅|ISP|流量|到期|重置
+    expected-status: 204
+    icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Auto.png
+    include-all: true
+    interval: 600
+    lazy: false
+    max-failed-times: 3
+    name: AUTO
+    tolerance: 100
+    type: url-test
+    url: https://cp.cloudflare.com/generate_204
+  - exclude-filter: (?i)Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置
+    expected-status: 204
+    filter: (?i)(?=.*(?:openai|chatgpt|gpt|GPT⁺))(?=.*(?:gemini|GM))(?=.*(?:copilot|CP))
+    icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/AI.png
+    include-all: true
+    interval: 600
+    lazy: false
+    max-failed-times: 3
+    name: AI-AUTO
+    tolerance: 100
+    type: url-test
+    url: https://cp.cloudflare.com/generate_204
+  - exclude-filter: (?i)Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置
+    expected-status: 204
+    filter: "(?i)(?=.*\\bOpenai\\b|openai|chatgpt|gpt|GPT)"
+    icon: https://testingcf.jsdelivr.net/gh/Orz-3/mini@master/Color/OpenAI.png
+    include-all: true
+    interval: 600
+    lazy: false
+    max-failed-times: 3
+    name: OpenAI-AUTO
+    tolerance: 100
+    type: url-test
+    url: https://cp.cloudflare.com/generate_204
+  - exclude-filter: (?i)Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置
+    expected-status: 204
+    filter: "(?i)(?=.*\\bGemini\\b|gemini|GEMINI|\\bGM\\b)"
+    icon: https://testingcf.jsdelivr.net/gh/sinspired/proxy-rules@main/ico/Gemini.png
+    include-all: true
+    interval: 600
+    lazy: false
+    max-failed-times: 3
+    name: Gemini-AUTO
+    tolerance: 100
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+  - exclude-filter: (?i)Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置
+    expected-status: 204
+    filter: "(?i)(?=.*\\bCopilot\\b|copilot|\\bCP\\b)"
+    icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Copilot.png
+    include-all: true
+    interval: 600
+    lazy: false
+    max-failed-times: 3
+    name: Copilot-AUTO
+    tolerance: 100
+    type: url-test
+    url: https://cp.cloudflare.com/generate_204
+  - exclude-filter: (?i)Traffic|Expire|Premium|⁻|频道|订阅|ISP|流量|到期|重置
+    expected-status: 204
+    filter: "(?i)(?=.*\\bX\\b|twitter)"
+    icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Cloudflare.png
+    include-all: true
+    interval: 600
+    lazy: false
+    max-failed-times: 3
+    name: CF-AUTO
+    tolerance: 100
+    type: url-test
+    url: https://cp.cloudflare.com/generate_204
+  - exclude-filter: "(?i)(Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|-(CN|RU)(\\||$))"
+    expected-status: 204
+    filter: "(?i)(?=.*\\bYoutube\\b|youtube|YT|YouTube|流媒体)"
+    icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/YouTube.png
+    include-all: true
+    interval: 600
+    lazy: false
+    max-failed-times: 3
+    name: YouTube-AUTO
+    tolerance: 100
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+  - exclude-filter: (?i)(Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置)
+    expected-status: 204
+    filter: "(?i)(?=.*(?:YouTube|YT|流媒体))(?=.*-CN(\\||$))"
+    icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/YouTube.png
+    include-all: true
+    interval: 600
+    lazy: false
+    max-failed-times: 3
+    name: YouTube-CN
+    tolerance: 100
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+  - exclude-filter: (?i)Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置
+    expected-status: 204
+    filter: "(?i)(?=.*\\bNetflix\\b|netflix|NF)"
+    icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Netflix.png
+    include-all: true
+    interval: 600
+    lazy: false
+    max-failed-times: 3
+    name: Netflix-AUTO
+    tolerance: 100
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+  - exclude-filter: (?i)Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置
+    expected-status: 204
+    filter: "(?i)(?=.*\\bDisney\\b|disney|D+)"
+    icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Disney.png
+    include-all: true
+    interval: 600
+    lazy: false
+    max-failed-times: 3
+    name: Disney-AUTO
+    tolerance: 100
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+  - exclude-filter: (?i)Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置
+    expected-status: 204
+    filter: (?i)^(?=.*TK|tiktok)(?=.*(?:(?:^|[^-])US|TK-US))
+    icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/TikTok.png
+    include-all: true
+    interval: 600
+    lazy: true
+    max-failed-times: 3
+    name: TK-US-AUTO
+    tolerance: 100
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+  - exclude-filter: (?i)Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置
+    expected-status: 204
+    filter: (?i)^(?=.*TK|tiktok)(?=.*(?:(?:^|[^-])JP|TK-JP))
+    icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/TikTok.png
+    include-all: true
+    interval: 600
+    lazy: true
+    max-failed-times: 3
+    name: TK-JP-AUTO
+    tolerance: 100
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+  - exclude-filter: (?i)Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置
+    expected-status: 204
+    filter: (?i)^(?=.*TK|tiktok)(?=.*(?:(?:^|[^-])VN|TK-VN))
+    icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/TikTok.png
+    include-all: true
+    interval: 600
+    lazy: true
+    max-failed-times: 3
+    name: TK-VN-AUTO
+    tolerance: 100
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+  - exclude-filter: (?i)Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置
+    expected-status: 204
+    filter: (?i)^(?=.*TK|tiktok)(?=.*(?:(?:^|[^-])SG|TK-SG))
+    icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/TikTok.png
+    include-all: true
+    interval: 600
+    lazy: true
+    max-failed-times: 3
+    name: TK-SG-AUTO
+    tolerance: 100
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+  - exclude-filter: (?i)Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置
+    expected-status: 204
+    filter: (?i)^(?=.*TK|tiktok)(?=.*(?:(?:^|[^-])TW|TK-TW))
+    icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/TikTok.png
+    include-all: true
+    interval: 600
+    lazy: true
+    max-failed-times: 3
+    name: TK-TW-AUTO
+    tolerance: 100
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+  - exclude-filter: (?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置
+    expected-status: 204
+    filter: "(?<!-)\\b(?:HK(?!⁻)|香港|港|Hong\\s?Kong)\\b"
+    icon: https://testingcf.jsdelivr.net/gh/Orz-3/mini@master/Color/HK.png
+    include-all: true
+    interval: 600
+    lazy: true
+    max-failed-times: 3
+    name: HK-AUTO
+    tolerance: 100
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+  - exclude-filter: (?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置
+    expected-status: 204
+    filter: "(?<!-)\\b(?:US(?!⁻)|美国|美|American)\\b"
+    icon: https://testingcf.jsdelivr.net/gh/Orz-3/mini@master/Color/US.png
+    include-all: true
+    interval: 600
+    lazy: true
+    max-failed-times: 3
+    name: US-AUTO
+    tolerance: 100
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+  - exclude-filter: (?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置
+    expected-status: 204
+    filter: "(?<!-)\\b(?:TW(?!⁻)|台湾|台|tai)\\b"
+    icon: https://testingcf.jsdelivr.net/gh/Orz-3/mini@master/Color/TW.png
+    include-all: true
+    interval: 600
+    lazy: true
+    max-failed-times: 3
+    name: TW-AUTO
+    tolerance: 100
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+  - exclude-filter: (?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置
+    expected-status: 204
+    filter: "(?<!-)\\b(?:SG(?!⁻)|新加坡|新|sin)\\b"
+    icon: https://testingcf.jsdelivr.net/gh/Orz-3/mini@master/Color/SG.png
+    include-all: true
+    interval: 600
+    lazy: true
+    max-failed-times: 3
+    name: SG-AUTO
+    tolerance: 100
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+  - exclude-filter: (?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置
+    expected-status: 204
+    filter: "(?<!-)\\b(?:JP(?!⁻)|日本|日|JAPAN)\\b"
+    icon: https://testingcf.jsdelivr.net/gh/Orz-3/mini@master/Color/JP.png
+    include-all: true
+    interval: 600
+    lazy: true
+    max-failed-times: 3
+    name: JP-AUTO
+    tolerance: 100
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+  - exclude-filter: (?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置
+    expected-status: 204
+    filter: "(?<!-)\\b(?:KR(?!⁻)|韩国|韩|首尔)\\b"
+    icon: https://testingcf.jsdelivr.net/gh/Orz-3/mini@master/Color/KR.png
+    include-all: true
+    interval: 600
+    lazy: true
+    max-failed-times: 3
+    name: KR-AUTO
+    tolerance: 100
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+rule-providers:
+  alipay:
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/alipay.yaml
+    type: http
+    url: https://testingcf.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/AliPay/AliPay.yaml
+  anthropic:
+    behavior: domain
+    format: mrs
+    interval: 86400
+    path: ./rule-set/geosite-anthropic.mrs
+    path-in-bundle: geo/geosite/anthropic.mrs
+    type: http
+    url: https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/anthropic.mrs
+  apple-intelligence:
+    behavior: domain
+    format: mrs
+    interval: 86400
+    path: ./rule-set/geosite-apple-intelligence.mrs
+    path-in-bundle: geo/geosite/apple-intelligence.mrs
+    type: http
+    url: https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/apple-intelligence.mrs
+  apple-tvplus:
+    behavior: domain
+    format: mrs
+    interval: 86400
+    path: ./rule-set/geosite-apple-tvplus.mrs
+    path-in-bundle: geo/geosite/apple-tvplus.mrs
+    type: http
+    url: https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/apple-tvplus.mrs
+  bing:
+    behavior: domain
+    format: mrs
+    interval: 86400
+    path: ./rule-set/geosite-bing.mrs
+    path-in-bundle: geo/geosite/bing.mrs
+    type: http
+    url: https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/bing.mrs
+  copilot:
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/copilot.yaml
+    type: http
+    url: https://testingcf.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Copilot/Copilot.yaml
+  extra-direct:
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/extra-direct.yaml
+    type: http
+    url: https://testingcf.jsdelivr.net/gh/sinspired/proxy-rules@main/extra-rules/mihomo/direct.yaml
+  google-gemini:
+    behavior: domain
+    format: mrs
+    interval: 86400
+    path: ./rule-set/geosite-google-gemini.mrs
+    path-in-bundle: geo/geosite/google-gemini.mrs
+    type: http
+    url: https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/google-gemini.mrs
+  iqiyi-intl:
+    behavior: domain
+    format: mrs
+    interval: 86400
+    path: ./rule-set/geosite-iqiyi-intl.mrs
+    path-in-bundle: geo/geosite/iqiyi@!cn.mrs
+    type: http
+    url: https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/iqiyi@!cn.mrs
+  openai:
+    behavior: domain
+    format: mrs
+    interval: 86400
+    path: ./rule-set/geosite-openai.mrs
+    path-in-bundle: geo/geosite/openai.mrs
+    type: http
+    url: https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/openai.mrs
+  tencent-intl:
+    behavior: domain
+    format: mrs
+    interval: 86400
+    path: ./rule-set/geosite-tencent-intl.mrs
+    path-in-bundle: geo/geosite/tencent@!cn.mrs
+    type: http
+    url: https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/tencent@!cn.mrs
+  tiktok:
+    behavior: domain
+    format: mrs
+    interval: 86400
+    path: ./rule-set/geosite-tiktok.mrs
+    path-in-bundle: geo/geosite/tiktok.mrs
+    type: http
+    url: https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/tiktok.mrs
+  twitter:
+    behavior: domain
+    format: mrs
+    interval: 86400
+    path: ./rule-set/geosite-twitter.mrs
+    path-in-bundle: geo/geosite/twitter.mrs
+    type: http
+    url: https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/twitter.mrs
+  youku-intl:
+    behavior: domain
+    format: mrs
+    interval: 86400
+    path: ./rule-set/geosite-youku-intl.mrs
+    path-in-bundle: geo/geosite/youku@!cn.mrs
+    type: http
+    url: https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/youku@!cn.mrs
+rules:
+  - GEOSITE,private,DIRECT
+  - GEOIP,private,DIRECT
+  - GEOSITE,category-ads-all,REJECT
+  - "PROCESS-NAME-REGEX,(?i)^(Weixin|WeChat|WeChatAppEx|QQ|DingTalk|WXWork|WeMeet)(\\.exe)?$,DIRECT"
+  - "PROCESS-NAME-REGEX,(?i)^(Meituan|Jingdong|JD|Quark|QuarkCloudDrive|quark_cloud_drive|TencentVideo|QQLive|iQIYI|QyClient|QyPlayer|Youku|BiliBili|哔哩哔哩)(\\.exe)?$,DIRECT"
+  - "PROCESS-NAME-REGEX,(?i)^(BaiduNetdisk|BaiduNetdiskHost|Thunder|XunleiDownload|cloudmusic|QQMusic|AliWangWang)(\\.exe)?$,DIRECT"
+  - PROCESS-NAME-REGEX,(?i)^(Weather|WeatherWidget|VidHub)$,DIRECT
+  - "PROCESS-NAME-REGEX,(?i)^(com\\.sankuai\\.meituan|com\\.sankuai\\.meituan\\.takeoutnew|com\\.tencent\\.mm|com\\.jingdong\\.app\\.mall|com\\.quark\\.browser)$,DIRECT"
+  - "PROCESS-NAME-REGEX,(?i)^(com\\.tencent\\.qqlive|com\\.qiyi\\.video|com\\.youku\\.phone|tv\\.danmaku\\.bili)$,DIRECT"
+  - "PROCESS-NAME-REGEX,(?i)^(com\\.eg\\.android\\.AlipayGphone|com\\.taobao\\.taobao|com\\.tencent\\.mobileqq|com\\.alibaba\\.android\\.rimet|com\\.tencent\\.wework)$,DIRECT"
+  - "PROCESS-NAME-REGEX,(?i)^(com\\.baidu\\.netdisk|com\\.xunlei\\.downloadprovider|com\\.netease\\.cloudmusic|com\\.tencent\\.qqmusic)$,DIRECT"
+  - "PROCESS-PATH-REGEX,(?i).*/(WeChat|Weixin|QQ|DingTalk|Quark|TencentVideo|QQLive|iQIYI|Youku|Bilibili|Weather|VidHub)\\.app/Contents/.*$,DIRECT"
+  - "PROCESS-PATH-REGEX,(?i).*/Weather\\.app/Contents/PlugIns/WeatherWidget\\.appex/Contents/MacOS/WeatherWidget$,DIRECT"
+  - RULE-SET,apple-intelligence,Apple-Intl
+  - RULE-SET,apple-tvplus,Apple-Intl
+  - RULE-SET,youku-intl,Media-Intl
+  - RULE-SET,tencent-intl,Media-Intl
+  - RULE-SET,iqiyi-intl,Media-Intl
+  - GEOSITE,biliintl,Media-Intl
+  - GEOSITE,apple-cn,CN
+  - GEOSITE,apple,Apple
+  - RULE-SET,alipay,CN
+  - RULE-SET,extra-direct,CN
+  - "PROCESS-NAME-REGEX,(?i)^Claude(\\.exe)?$,Claude"
+  - "PROCESS-PATH-REGEX,(?i).*/Claude\\.app/Contents/.*$,Claude"
+  - PROCESS-NAME,com.anthropic.claude,Claude
+  - RULE-SET,anthropic,Claude
+  - "PROCESS-NAME-REGEX,(?i)^ChatGPT(\\.exe)?$,OpenAI"
+  - "PROCESS-PATH-REGEX,(?i).*/ChatGPT\\.app/Contents/.*$,OpenAI"
+  - PROCESS-NAME,com.openai.chatgpt,OpenAI
+  - RULE-SET,openai,OpenAI
+  - "PROCESS-NAME-REGEX,(?i)^Gemini(\\.exe)?$,Gemini"
+  - "PROCESS-PATH-REGEX,(?i).*/Gemini\\.app/Contents/.*$,Gemini"
+  - PROCESS-NAME,com.google.android.apps.bard,Gemini
+  - RULE-SET,google-gemini,Gemini
+  - "PROCESS-NAME-REGEX,(?i)^(Copilot|CopilotApp|CopilotAppHost|M365Copilot)(\\.exe)?$,Copilot"
+  - "PROCESS-PATH-REGEX,(?i).*/(Copilot|Microsoft Copilot)\\.app/Contents/.*$,Copilot"
+  - "PROCESS-NAME-REGEX,(?i)^(com\\.microsoft\\.office\\.officehubrow|com\\.microsoft\\.copilot)$,Copilot"
+  - RULE-SET,copilot,Copilot
+  - RULE-SET,bing,Bing
+  - PROCESS-NAME,com.twitter.android,Twitter
+  - RULE-SET,twitter,Twitter
+  - "PROCESS-NAME-REGEX,(?i)^(Poe|Perplexity|Notion)(\\.exe)?$,AI"
+  - "PROCESS-PATH-REGEX,(?i).*/(Poe|Perplexity|Notion)\\.app/Contents/.*$,AI"
+  - "PROCESS-NAME-REGEX,(?i)^(com\\.poe\\.android|com\\.quora\\.poe\\.android|ai\\.perplexity\\.app\\.android|notion\\.id)$,AI"
+  - GEOSITE,category-ai-!cn,AI
+  - "PROCESS-NAME-REGEX,(?i)^Telegram(\\.exe)?$,Telegram"
+  - "PROCESS-PATH-REGEX,(?i).*/Telegram\\.app/Contents/.*$,Telegram"
+  - "PROCESS-NAME-REGEX,(?i)^(org\\.telegram\\.messenger|org\\.thunderdog\\.challegram)$,Telegram"
+  - GEOSITE,telegram,Telegram
+  - GEOSITE,spotify,Spotify
+  - GEOSITE,netflix,Netflix
+  - GEOSITE,tiktok,TikTok
+  - GEOSITE,youtube,YouTube
+  - GEOSITE,google,Google
+  - GEOSITE,disney,Disney
+  - GEOSITE,cloudflare,Cloudflare
+  - "PROCESS-NAME-REGEX,(?i)^WhatsApp(\\.exe)?$,PROXY"
+  - "PROCESS-PATH-REGEX,(?i).*/WhatsApp\\.app/Contents/.*$,PROXY"
+  - "PROCESS-NAME-REGEX,(?i)^(com\\.whatsapp|com\\.whatsapp\\.w4b)$,PROXY"
+  - PROCESS-NAME,com.github.android,PROXY
+  - GEOSITE,github,PROXY
+  - GEOSITE,category-porn,Adult
+  - GEOSITE,cn,DIRECT
+  - GEOIP,twitter,Twitter
+  - GEOIP,telegram,Telegram
+  - GEOIP,spotify,Spotify
+  - GEOIP,google,Google
+  - GEOIP,cloudflare,Cloudflare
+  - GEOIP,cn,DIRECT
+  - MATCH,FINAL
+skip-auth-prefixes:
+  - 127.0.0.1/8
+  - ::1/128
+sniffer:
+  enable: true
+  force-domain:
+    - +.v2ex.com
+  override-destination: false
+  port-whitelist:
+    - "80"
+    - "443"
+  sniff:
+    HTTP:
+      override-destination: true
+      ports:
+        - 80
+        - 8080-8880
+    QUIC:
+      ports:
+        - 443
+    TLS:
+      ports:
+        - 443
+        - 8443
+socks-port: 7891
+tcp-concurrent: true
+tun:
+  auto-redirect: false
+  dns-hijack:
+    - 0.0.0.0:53
+  enable: false
+  route-address:
+    - 0.0.0.0/1
+    - 128.0.0.0/1
+    - ::/1
+    - 8000::/1
+  route-address-set:
+    - google_ip
+  route-exclude-address-set:
+    - lan
+    - private
+    - cn_ip
+  stack: mips
+unified-delay: true
